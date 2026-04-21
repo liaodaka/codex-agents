@@ -1,29 +1,29 @@
 # codex-agents
 
-Minimal execution standards for Codex and similar coding agents.
+面向 Codex 及类似编码代理的最小执行标准。
 
-This repository contains a small, practical agent standard adapted from `CLAUDE.original.md` and rewritten as an executable working guide for Codex.
+这个仓库提供一份从 `CLAUDE.original.md` 改写而来的简洁规范，并将其整理为适合 Codex 执行的工作标准。
 
-## Files
+## 文件说明
 
-- `AGENTS.md`: English primary version
-- `AGENTS.zh-CN.md`: Chinese translation
+- `AGENTS.md`：英文主版
+- `AGENTS.zh-CN.md`：中文翻译版
 
-## Purpose
+## 仓库目的
 
-These standards are designed to reduce common LLM coding mistakes by emphasizing:
+这份标准的目标是减少常见的 LLM 编码失误，重点强调：
 
-- thinking before coding
-- simplicity first
-- surgical changes
-- goal-driven execution
+- 编码前先思考
+- 简单优先
+- 外科手术式修改
+- 目标驱动执行
 
-## Usage
+## 使用方式
 
-Use `AGENTS.md` as the primary instruction file for Codex-style agents.
+将 `AGENTS.md` 作为 Codex 类代理的主指令文件使用。
 
-Use `AGENTS.zh-CN.md` when a Chinese reference or translation is helpful for human collaborators.
+如果人类协作者需要中文说明，可参考 `AGENTS.zh-CN.md`。
 
-## Scope
+## 范围
 
-This repository is intentionally minimal. It is not a framework, template, or policy bundle.
+这个仓库刻意保持最小化。它不是框架、模板，也不是一整套泛化策略集合。
